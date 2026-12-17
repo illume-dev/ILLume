@@ -13,3 +13,4 @@ plotly==5.17.0
 requests==2.31.0
 fbprophet==0.7.1
 pmdarima==2.0.4
+pytest
